@@ -1,0 +1,27 @@
+# requirements.txt — Python packages needed to run NewsBot
+#
+# Install all of these with:
+#   pip install -r requirements.txt
+#
+# Think of this file like a shopping list — it tells pip exactly
+# what to buy (install) and optionally which version to get.
+
+# IRC client library — handles all the IRC protocol details
+# (connecting, sending/receiving messages, ping/pong, etc.)
+irc>=20.0.0
+
+# HTTP requests — fetches web pages (like a browser, but in Python)
+requests>=2.31.0
+
+# HTML/XML parser — navigates and extracts data from web page HTML
+beautifulsoup4>=4.12.0
+
+# lxml is a faster HTML parser backend for BeautifulSoup (optional but recommended)
+lxml>=5.0.0
+
+# RSS/Atom feed parser — handles all the RSS format variants
+# Used for Google News RSS and any custom RSS feeds you configure
+feedparser>=6.0.10
+
+# TLS/SSL support for secure IRC connections (port 6697)
+pyOpenSSL>=24.0.0
